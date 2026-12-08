@@ -31,7 +31,7 @@
  },
  "GBPCHF|BUY|H4": {
   "full": "2026-10-22 12:00:00",
-  "missing_sig": "timeframes,structure,rr"
+  "missing_sig": "timeframes,engulf,rr"
  },
  "NZDCAD|SELL|H4": {
   "full": "2026-11-27 20:00:00"
@@ -76,17 +76,18 @@
   "full": "2026-10-16 20:00:00"
  },
  "AUDCHF|SELL|H4": {},
- "AUDUSD|SELL|H4": {
-  "missing_sig": "retest,engulf,rr"
- },
+ "AUDUSD|SELL|H4": {},
  "AUDJPY|SELL|H4": {
   "full": "2026-11-30 16:00:00",
   "missing_sig": "retest,engulf,rr"
  },
- "EURAUD|BUY|H4": {},
+ "EURAUD|BUY|H4": {
+  "missing_sig": "timeframes,engulf,rr"
+ },
  "NZDCAD|BUY|H4": {},
  "USDJPY|BUY|H4": {
-  "full": "2026-11-10 04:00:00"
+  "full": "2026-11-10 04:00:00",
+  "missing_sig": "retest,engulf,rr"
  },
  "GBPNZD|SELL|H4": {},
  "NZDCAD|SELL|2H": {
@@ -112,7 +113,9 @@
  "GBPCHF|BUY|2H": {
   "full": "2026-10-26 18:00:00"
  },
- "AUDCAD|SELL|H4": {},
+ "AUDCAD|SELL|H4": {
+  "missing_sig": "timeframes,retest,rr"
+ },
  "EURAUD|SELL|1H": {
   "full": "2026-10-22 11:00:00"
  },
@@ -122,10 +125,11 @@
  },
  "AUDCAD|BUY|H4": {},
  "GBPUSD|SELL|H4": {
-  "full": "2026-10-26 04:00:00",
-  "missing_sig": "retest,engulf,rr"
+  "full": "2026-10-26 04:00:00"
  },
- "GBPJPY|SELL|H4": {},
+ "GBPJPY|SELL|H4": {
+  "missing_sig": "structure,engulf,rr"
+ },
  "GBPCHF|BUY|1H": {
   "full": "2026-10-23 17:00:00"
  },
@@ -152,8 +156,7 @@
   "full": "2026-11-02 16:00:00"
  },
  "NZDUSD|SELL|H4": {
-  "full": "2026-11-24 20:00:00",
-  "missing_sig": "retest,engulf,rr"
+  "full": "2026-11-24 20:00:00"
  },
  "USDCAD|BUY|2H": {
   "full": "2026-12-03 10:00:00"
@@ -165,7 +168,8 @@
   "missing_sig": "timeframes,engulf,rr"
  },
  "GBPAUD|BUY|H4": {
-  "full": "2026-11-02 16:00:00"
+  "full": "2026-11-02 16:00:00",
+  "missing_sig": "engulf,rr"
  },
  "GBPJPY|BUY|30M": {
   "full": "2026-11-02 02:00:00"
@@ -194,10 +198,10 @@
  "USDJPY|BUY|2H": {
   "full": "2026-11-10 08:00:00"
  },
- "EURGBP|BUY|H4": {},
- "EURCHF|BUY|H4": {
-  "missing_sig": "timeframes,structure,rr"
+ "EURGBP|BUY|H4": {
+  "missing_sig": "ema,engulf,rr"
  },
+ "EURCHF|BUY|H4": {},
  "EURNZD|BUY|1H": {
   "full": "2026-11-16 23:00:00"
  },
