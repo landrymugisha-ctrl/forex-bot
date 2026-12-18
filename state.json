@@ -35,14 +35,16 @@
   "full": "2026-10-22 12:00:00"
  },
  "NZDCAD|SELL|H4": {
-  "full": "2026-11-27 20:00:00"
+  "full": "2026-11-27 20:00:00",
+  "missing_sig": "ema,retest,rr"
  },
  "EURJPY|SELL|H4": {
-  "full": "2026-10-30 08:00:00"
+  "full": "2026-10-30 08:00:00",
+  "missing_sig": "timeframes,retest,rr"
  },
  "GBPCAD|SELL|H4": {
   "full": "2026-10-30 12:00:00",
-  "missing_sig": "retest,engulf,rr"
+  "missing_sig": "retest,rr"
  },
  "EURCHF|SELL|H4": {
   "full": "2026-11-24 12:00:00"
@@ -84,10 +86,11 @@
  "EURAUD|BUY|H4": {},
  "NZDCAD|BUY|H4": {},
  "USDJPY|BUY|H4": {
-  "full": "2026-11-10 04:00:00",
-  "missing_sig": "ema,retest,rr"
+  "full": "2026-11-10 04:00:00"
  },
- "GBPNZD|SELL|H4": {},
+ "GBPNZD|SELL|H4": {
+  "missing_sig": "timeframes,structure,rr"
+ },
  "NZDCAD|SELL|2H": {
   "full": "2026-10-28 04:00:00"
  },
@@ -96,7 +99,7 @@
  },
  "AUDNZD|SELL|H4": {},
  "NZDCHF|BUY|H4": {
-  "missing_sig": "timeframes,rr"
+  "missing_sig": "timeframes,engulf,rr"
  },
  "EURJPY|BUY|2H": {
   "full": "2026-10-20 12:00:00"
@@ -113,7 +116,9 @@
  "GBPCHF|BUY|2H": {
   "full": "2026-10-26 18:00:00"
  },
- "AUDCAD|SELL|H4": {},
+ "AUDCAD|SELL|H4": {
+  "missing_sig": "timeframes,ema"
+ },
  "EURAUD|SELL|1H": {
   "full": "2026-10-22 11:00:00"
  },
@@ -124,7 +129,7 @@
  "AUDCAD|BUY|H4": {},
  "GBPUSD|SELL|H4": {
   "full": "2026-10-26 04:00:00",
-  "missing_sig": "retest,engulf,rr"
+  "missing_sig": "retest,rr"
  },
  "GBPJPY|SELL|H4": {},
  "GBPCHF|BUY|1H": {
@@ -154,7 +159,7 @@
  },
  "NZDUSD|SELL|H4": {
   "full": "2026-11-24 20:00:00",
-  "missing_sig": "retest,engulf,rr"
+  "missing_sig": "retest,rr"
  },
  "USDCAD|BUY|2H": {
   "full": "2026-12-08 20:00:00"
@@ -188,9 +193,7 @@
  },
  "GBPCAD|BUY|H4": {},
  "EURUSD|BUY|H4": {},
- "CADJPY|SELL|H4": {
-  "missing_sig": "timeframes,engulf,rr"
- },
+ "CADJPY|SELL|H4": {},
  "GBPCHF|SELL|2H": {
   "full": "2026-11-23 10:00:00"
  },
@@ -231,5 +234,8 @@
  },
  "AUDCHF|SELL|2H": {
   "full": "2026-12-15 20:00:00"
+ },
+ "EURAUD|BUY|30M": {
+  "full": "2026-12-18 19:00:00"
  }
 }
