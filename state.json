@@ -8,11 +8,11 @@
   "full": "2026-11-24 12:00:00"
  },
  "AUDCHF|BUY|H4": {
-  "full": "2026-12-22 04:00:00",
-  "missing_sig": "timeframes,structure,rr"
+  "full": "2026-12-22 04:00:00"
  },
  "AUDNZD|BUY|H4": {
-  "full": "2026-10-14 00:00:00"
+  "full": "2026-10-14 00:00:00",
+  "missing_sig": "timeframes,engulf,rr"
  },
  "USDCHF|BUY|H4": {},
  "EURAUD|SELL|H4": {
@@ -53,8 +53,7 @@
   "full": "2026-11-24 12:00:00"
  },
  "AUDJPY|BUY|H4": {
-  "full": "2026-10-30 12:00:00",
-  "missing_sig": "timeframes,retest,rr"
+  "full": "2026-10-30 12:00:00"
  },
  "CADJPY|SELL|30M": {
   "full": "2026-11-30 09:30:00"
@@ -91,7 +90,7 @@
  "NZDCAD|BUY|H4": {},
  "USDJPY|BUY|H4": {
   "full": "2026-12-18 20:00:00",
-  "missing_sig": "structure,engulf,rr"
+  "missing_sig": "engulf,rr"
  },
  "GBPNZD|SELL|H4": {},
  "NZDCAD|SELL|2H": {
@@ -102,7 +101,6 @@
  },
  "AUDNZD|SELL|H4": {},
  "NZDCHF|BUY|H4": {
-  "missing_sig": "engulf,rr",
   "full": "2026-12-24 00:00:00"
  },
  "EURJPY|BUY|2H": {
