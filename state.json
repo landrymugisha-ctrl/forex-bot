@@ -19,8 +19,7 @@
   "full": "2026-12-31 12:00:00"
  },
  "EURAUD|SELL|H4": {
-  "full": "2026-11-05 04:00:00",
-  "missing_sig": "timeframes,engulf,rr"
+  "full": "2026-11-05 04:00:00"
  },
  "EURNZD|SELL|H4": {
   "full": "2026-12-31 12:00:00"
@@ -134,9 +133,7 @@
  "GBPCHF|BUY|30M": {
   "full": "2026-10-23 13:30:00"
  },
- "AUDCAD|BUY|H4": {
-  "missing_sig": "structure,engulf,rr"
- },
+ "AUDCAD|BUY|H4": {},
  "GBPUSD|SELL|H4": {
   "full": "2026-10-26 04:00:00"
  },
