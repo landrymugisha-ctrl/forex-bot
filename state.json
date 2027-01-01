@@ -9,23 +9,22 @@
   "missing_sig": "timeframes,engulf,rr"
  },
  "AUDCHF|BUY|H4": {
-  "full": "2026-12-22 04:00:00",
-  "missing_sig": "timeframes,structure,rr"
+  "full": "2026-12-22 04:00:00"
  },
  "AUDNZD|BUY|H4": {
   "full": "2026-10-14 00:00:00",
-  "missing_sig": "timeframes,rr"
+  "missing_sig": "timeframes,engulf,rr"
  },
  "USDCHF|BUY|H4": {
-  "missing_sig": "engulf,rr",
+  "missing_sig": "retest,engulf,rr",
   "full": "2026-12-31 12:00:00"
  },
  "EURAUD|SELL|H4": {
   "full": "2026-11-05 04:00:00",
-  "missing_sig": "timeframes,rr"
+  "missing_sig": "timeframes,engulf,rr"
  },
  "EURNZD|SELL|H4": {
-  "missing_sig": "engulf,rr",
+  "missing_sig": "retest,engulf,rr",
   "full": "2026-12-31 12:00:00"
  },
  "GBPNZD|BUY|H4": {},
@@ -48,13 +47,15 @@
   "full": "2026-12-18 20:00:00"
  },
  "EURJPY|SELL|H4": {
-  "full": "2026-10-30 08:00:00"
+  "full": "2026-10-30 08:00:00",
+  "missing_sig": "structure,retest,rr"
  },
  "GBPCAD|SELL|H4": {
   "full": "2026-10-30 12:00:00"
  },
  "EURCHF|SELL|H4": {
-  "full": "2026-11-24 12:00:00"
+  "full": "2026-11-24 12:00:00",
+  "missing_sig": "timeframes,engulf,rr"
  },
  "AUDJPY|BUY|H4": {
   "full": "2026-10-30 12:00:00"
@@ -86,7 +87,9 @@
   "full": "2026-10-16 20:00:00"
  },
  "AUDCHF|SELL|H4": {},
- "AUDUSD|SELL|H4": {},
+ "AUDUSD|SELL|H4": {
+  "missing_sig": "timeframes,structure,rr"
+ },
  "AUDJPY|SELL|H4": {
   "full": "2026-12-30 04:00:00"
  },
@@ -131,11 +134,15 @@
  "GBPCHF|BUY|30M": {
   "full": "2026-10-23 13:30:00"
  },
- "AUDCAD|BUY|H4": {},
+ "AUDCAD|BUY|H4": {
+  "missing_sig": "engulf,rr"
+ },
  "GBPUSD|SELL|H4": {
   "full": "2026-10-26 04:00:00"
  },
- "GBPJPY|SELL|H4": {},
+ "GBPJPY|SELL|H4": {
+  "missing_sig": "timeframes,structure,rr"
+ },
  "GBPCHF|BUY|1H": {
   "full": "2026-10-23 17:00:00"
  },
@@ -162,8 +169,7 @@
   "full": "2026-12-08 08:00:00"
  },
  "NZDUSD|SELL|H4": {
-  "full": "2026-12-30 16:00:00",
-  "missing_sig": "structure,engulf,rr"
+  "full": "2026-12-30 16:00:00"
  },
  "USDCAD|BUY|2H": {
   "full": "2026-12-08 20:00:00"
@@ -274,5 +280,8 @@
  },
  "EURNZD|SELL|1H": {
   "full": "2026-12-31 02:00:00"
+ },
+ "AUDCAD|BUY|2H": {
+  "full": "2026-12-31 18:00:00"
  }
 }
